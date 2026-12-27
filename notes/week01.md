@@ -1,3 +1,5 @@
+**Week1 Day1**
+
 Summary
 
 → What is bioinformatics? why is it used?
@@ -29,6 +31,17 @@ By virtual screening, we can detect digitally, which top 10-20 drug molecule can
 ③ Evolutionary Biology: Data of multiple different species is compared.
 ④ System Biology & AI:
 Complex disease like cancer is analyzed by analyzing all layers like genomics + proteomics + ... using AI models.
+
+**Week1 Day2**
+
+A GenBank(.gb) file contains metadata of the sequence (starting with Locus, Definition, Accession, Version, Keywords, Source, Organism, Reference), its features (Source, Gene, Exon, CDS) and its numbered raw nucleotide sequence with the file ending in //
+
+**Week1 Day3**
+
+In India, one can get research internships mainly through the following three ways:
+1. National Fellowships Eg. IAS, INSA, NASI, JNCASR
+2. Institute Central Portals Eg. IISERS, IITS open its own website portals
+3. Direct Faculty Outreach
 
 One-line takeaway:
 
